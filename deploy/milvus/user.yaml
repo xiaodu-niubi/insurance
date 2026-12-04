@@ -1,0 +1,11 @@
+credential:
+  dashscope_apikey:
+    apikey: 你的阿里云apikey(用户稠密向量向量化)
+
+function:
+  rerank:
+    model:
+      providers:
+        ali:
+          credential: dashscope_apikey
+          # url: https://dashscope.aliyuncs.com/api/v1/services/rerank/text-rerank/text-rerank

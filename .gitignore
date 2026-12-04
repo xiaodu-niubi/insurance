@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+**/.venv/
+**/node_modules/
+**/dist/
+**/__pycache__/
+**/*.pyc
+**/*.tsbuildinfo
+**/.idea/
+**/.backups/
+**/.pytest_cache/
+*.log
+/tmp/
